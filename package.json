@@ -1,0 +1,21 @@
+{
+  "name": "fabric-filter",
+  "version": "1.0.0",
+  "description": "Privacy-first cross-browser extension (Chrome & Safari) that filters clothing ecommerce grids by fabric composition across 10 major US & EU retailers.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "safari:convert": "xcrun safari-web-extension-converter dist/extension --project-location dist/safari-xcode --app-name \"Fabric Filter\" --bundle-identifier com.portfolio.fabricfilter"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

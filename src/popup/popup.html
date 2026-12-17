@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fabric Filter</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      width: 300px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #ffffff;
+      color: #111827;
+      font-size: 12px;
+    }
+    .header {
+      background: #111827;
+      color: #ffffff;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+    }
+    .version {
+      font-size: 11px;
+      color: #9ca3af;
+    }
+    .content {
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .status-card {
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      line-height: 1.4;
+    }
+    .status-card.active {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+      color: #065f46;
+    }
+    .section-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+    .store-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+    .store-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 9px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+      background: #ffffff;
+      color: #111827;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 11px;
+      transition: border-color 0.12s ease;
+    }
+    .store-link:hover {
+      border-color: #111827;
+    }
+    .store-link span {
+      color: #9ca3af;
+      font-size: 10px;
+    }
+    .footer {
+      border-top: 1px solid #f3f4f6;
+      padding-top: 9px;
+      font-size: 11px;
+      color: #6b7280;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>Fabric Filter</span>
+    </div>
+    <span class="version">v1.0.0</span>
+  </div>
+
+  <div class="content">
+    <div id="tab-status" class="status-card">
+      Visit any supported store below to filter product grids by material composition.
+    </div>
+
+    <div>
+      <div class="section-label">Supported Retailers (10)</div>
+      <div class="store-grid" id="store-grid"></div>
+    </div>
+
+    <div class="footer">
+      <span>100% local · Zero tracking</span>
+      <span>EN · ES · FR · PT</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
